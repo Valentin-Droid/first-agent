@@ -3,3 +3,8 @@ smolagents==1.13.0
 requests
 duckduckgo_search
 pandas
+gradio==5.23.1
+huggingface_hub<1
+pytz
+litellm
+python-dotenv

@@ -16,3 +16,5 @@ tags:
 ---
 
 Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
+
+Projet basé sur le modèle [First_agent_template](https://huggingface.co/spaces/agents-course/First_agent_template) du cours Hugging Face Agents.
